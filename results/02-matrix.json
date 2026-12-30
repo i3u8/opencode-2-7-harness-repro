@@ -1,0 +1,124 @@
+{
+  "toolCatalog": {
+    "v2.6.7": {
+      "build": [
+        "edit",
+        "glob",
+        "grep",
+        "question",
+        "read",
+        "shell",
+        "skill",
+        "subagent",
+        "webfetch",
+        "websearch",
+        "write",
+        "execute"
+      ],
+      "explore": [
+        "glob",
+        "grep",
+        "read",
+        "shell",
+        "webfetch",
+        "websearch"
+      ],
+      "plan": [
+        "edit",
+        "glob",
+        "grep",
+        "question",
+        "read",
+        "shell",
+        "skill",
+        "subagent",
+        "webfetch",
+        "websearch",
+        "write",
+        "execute"
+      ],
+      "noExec": []
+    },
+    "v2.7.0": {
+      "build": [
+        "edit",
+        "glob",
+        "grep",
+        "question",
+        "read",
+        "shell",
+        "skill",
+        "subagent",
+        "websearch",
+        "write",
+        "execute"
+      ],
+      "explore": [
+        "glob",
+        "grep",
+        "read",
+        "shell",
+        "websearch",
+        "execute"
+      ],
+      "plan": [
+        "edit",
+        "glob",
+        "grep",
+        "question",
+        "read",
+        "shell",
+        "skill",
+        "subagent",
+        "websearch",
+        "write",
+        "execute"
+      ],
+      "noExec": []
+    }
+  },
+  "headerOverride": {
+    "v2.6.7": {
+      "authHeader": "Bearer dummy-default-key",
+      "contentTypeHeader": "application/json",
+      "customHeader": "from-provider-config"
+    },
+    "v2.7.0": {
+      "authHeader": "Bearer custom-override-token",
+      "contentTypeHeader": "application/json; charset=utf-8",
+      "customHeader": "from-provider-config"
+    }
+  },
+  "codeModeFetch": {
+    "v2.6.7": {
+      "allow": "{\"status\":200,\"body\":{\"ok\":true,\"from\":\"local-target\"}}",
+      "deny": "200",
+      "abort": "ReferenceError: Unknown identifier 'AbortController'.\n    at <program>:1:16"
+    },
+    "v2.7.0": {
+      "allow": "{\"status\":200,\"body\":{\"ok\":true,\"from\":\"local-target\"}}",
+      "deny": "200",
+      "abort": "ReferenceError: Unknown identifier 'setTimeout'.\n    at <program>:1:35"
+    }
+  },
+  "opencodeApi": {
+    "v2.6.7": {
+      "buildInfo": "Error: opencode:// URLs are off. In a local or dev build, enable them with OPENCODE_FLAGS=opencode_api or \"experimental\": { \"opencode_api\": true }.\n    at <program>:1:17",
+      "planInfo": "Error: opencode:// URLs are off. In a local or dev build, enable them with OPENCODE_FLAGS=opencode_api or \"experimental\": { \"opencode_api\": true }.\n    at <program>:1:17"
+    },
+    "v2.7.0": {
+      "buildInfo": "{\"status\":200,\"data\":{\"version\":\"2.7.0\",\"pid\":4183739,\"hostname\":\"sandbox-host\",\"urls\":[\"http://127.0.0.1:37107\"],\"paths\":{\"tmp\":\"/tmp/opencode\"},\"capabilities\":{\"persistentPty\":true}}}",
+      "planInfo": "Error: Permission denied: opencode_api\n    at <program>:1:17"
+    }
+  },
+  "opencodeApiGuardsV270": {
+    "nonAllowlist": "Error: opencode:// does not expose GET /api/fs/read. It only exposes a curated subset of the OpenCode API (see skill://opencode/api.md); use a built-in tool instead.\n    at <program>:1:17",
+    "sessionPermsGuard": "Error: opencode:// cannot set session permissions.\n    at <program>:1:17",
+    "routeScopedDeny": "{\"getInfo\":200,\"postSession\":\"unexpected\"}",
+    "externalDirDeny": "200"
+  },
+  "graduatedFlagsV270": {
+    "experimentalFalseIgnored": "{\"apiStatus\":200,\"timeoutErr\":\"`sleep 3` was stopped at its 0.25-second timeout. If it needs longer, pass a larger timeout (or 0 for no timeout).\\n\\nIt printed nothing.\",\"zeroOut\":{\"exitCode\":0,\"truncated\":false,\"wallTimeSeconds\":0.001,\"output\":\"timeout-zero-ok\\n\"}}",
+    "persistentShell": "{\"shellID\":\"sh_2c47f5cbf0010Bp4fqHELT72Je\",\"exitCode\":null,\"truncated\":false,\"fullOutputPath\":\"<sandbox>/tmp-matrix/v2.7.0-persistent-shell/data/opencode/shell/db79af5e13a38a311611fcd5b2b6acf7307299e0/sh_2c47f5cbf0010Bp4fqHELT72Je.out\",\"pid\":4184324,\"wallTimeSeconds\":0.005,\"output\":\"Command moved to the background (shell ID: sh_2c47f5cbf0010Bp4fqHELT72Je).\\nPID: 4184324\\nOutput is streaming to: <sandbox>/tmp-matrix/v2.7.0-persistent-shell/data/opencode/shell/db79af5e13a38a311611fcd5b2b6acf7307299e0/sh_2c47f5cbf0010Bp4fqHELT72Je.out\"}"
+  }
+}

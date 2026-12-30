@@ -1,0 +1,18 @@
+{
+  "worktreeEditDeny": {
+    "v2.6.7": {
+      "hasWorktreeCreate": true,
+      "hasWorktreeRemove": false,
+      "hasWorktreeList": true
+    },
+    "v2.7.0": {
+      "hasWorktreeCreate": false,
+      "hasWorktreeRemove": false,
+      "hasWorktreeList": true
+    }
+  },
+  "sessionCreateExtDir": {
+    "v2.6.7": "Created session ses_d3b7eded4ffe1HeBvz5Mk33VFK in /tmp.",
+    "v2.7.0": "{\"error\":{\"type\":\"permission.rejected\",\"message\":\"Permission denied: external_directory\"},\"content\":[]}"
+  }
+}
